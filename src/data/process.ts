@@ -1,44 +1,44 @@
 export const processSteps = [
   {
     number: '01',
-    title: 'Konsultasi WhatsApp',
+    title: 'Konsultasi via WhatsApp',
     description:
-      'Anda bisa kirim foto area, ukuran kasar, lokasi, referensi desain, dan kebutuhan kabinet.',
+      'Kirim foto area, perkiraan ukuran, lokasi proyek, dan contoh desain. Ceritakan juga kebutuhan kabinet Anda.',
   },
   {
     number: '02',
-    title: 'Survey & Pengukuran',
+    title: 'Survei dan pengukuran',
     description:
-      'Tim melakukan pengukuran lokasi dengan biaya Rp500.000. Biaya ini mengurangi total tagihan jika lanjut produksi.',
+      'Kami datang untuk mengukur ruang. Biayanya Rp500.000 dan kami potong dari total tagihan jika Anda lanjut ke produksi.',
   },
   {
     number: '03',
-    title: 'Desain 3D Kabinet',
+    title: 'Desain 3D kabinet',
     description:
-      'Kami bantu membuat desain 3D kabinet agar bentuk, layout, pembagian rak/laci, dan tampilan lebih mudah dipahami.',
+      'Kami membuat desain 3D agar Anda bisa melihat bentuk kabinet, susunannya di ruang, serta pembagian rak dan laci.',
   },
   {
     number: '04',
-    title: 'Penawaran Resmi',
+    title: 'Penawaran resmi',
     description:
-      'Penawaran resmi dibuat setelah pengukuran, berdasarkan ukuran, material, aksesoris, top table, dan tingkat kesulitan.',
+      'Setelah mengukur, kami menyusun penawaran sesuai ukuran, bahan, aksesori, top table, dan tingkat kesulitan pemasangan.',
   },
   {
     number: '05',
-    title: 'Produksi Workshop',
+    title: 'Produksi di workshop',
     description:
-      'Setelah termin pertama dibayarkan, kabinet mulai diproduksi di workshop sesuai spesifikasi yang disepakati.',
+      'Setelah Anda membayar termin pertama, kami membuat kabinet di workshop sesuai spesifikasi yang disepakati.',
   },
   {
     number: '06',
-    title: 'Pengiriman & Pemasangan',
+    title: 'Pengiriman dan pemasangan',
     description:
-      'Termin kedua dibayarkan sebelum pengiriman dan pemasangan. Tim memasang kabinet di lokasi dan merapikan detail akhir.',
+      'Anda membayar termin kedua sebelum kami mengirim dan memasang kabinet. Tim kami merapikan detail akhir di lokasi.',
   },
   {
     number: '07',
-    title: 'Serah Terima',
+    title: 'Serah terima',
     description:
-      'Pelunasan dilakukan setelah pekerjaan selesai dicek bersama dan siap digunakan.',
+      'Kita mengecek hasil pemasangan bersama. Anda melunasi pembayaran setelah kabinet siap digunakan.',
   },
 ];

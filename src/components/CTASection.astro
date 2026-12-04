@@ -11,45 +11,35 @@ const isSimple = variant === 'simple';
 
 <section class="bg-slate-950 px-6 py-20 text-white">
   <div class="mx-auto max-w-4xl text-center">
-    <p class="text-sm font-semibold uppercase tracking-[0.3em] text-slate-300">
-      Mulai Diskusi
-    </p>
-
-    <h2 class="mt-4 text-3xl font-bold tracking-tight md:text-5xl">
-      Ingin membuat kitchen set, wardrobe, kabinet, atau wall panel?
+    <h2 class="text-3xl font-bold tracking-tight md:text-5xl">
+      Konsultasikan rencana kabinet Anda
     </h2>
 
     <p class="mx-auto mt-5 max-w-2xl leading-8 text-slate-300">
-      Kirim foto area, ukuran kasar, dan referensi kabinet yang Anda suka.
-      Kami bantu cek kebutuhan, pilihan material, dan estimasi awal sebelum
-      survey atau produksi.
+      {isSimple && 'Kirim foto area, perkiraan ukuran, dan contoh desain yang Anda suka. '}
+      Kami bantu memilih bahan dan memberi estimasi biaya sebelum survei atau produksi.
     </p>
 
-    {isSimple ? (
-      <p class="mx-auto mt-6 max-w-2xl text-sm leading-7 text-slate-300">
-        Untuk estimasi awal, cukup kirim foto area, ukuran kasar, dan referensi
-        kabinet yang Anda suka.
-      </p>
-    ) : (
+    {!isSimple && (
       <div class="mx-auto mt-8 grid max-w-2xl gap-3 text-left sm:grid-cols-3">
         <div class="rounded-2xl bg-white/10 p-4">
-          <p class="text-sm font-semibold text-white">1. Kirim Foto</p>
+          <p class="text-sm font-semibold text-white">Foto area</p>
           <p class="mt-2 text-sm leading-6 text-slate-300">
             Foto area yang ingin dibuat kitchen set atau kabinet.
           </p>
         </div>
 
         <div class="rounded-2xl bg-white/10 p-4">
-          <p class="text-sm font-semibold text-white">2. Kirim Ukuran</p>
+          <p class="text-sm font-semibold text-white">Perkiraan ukuran</p>
           <p class="mt-2 text-sm leading-6 text-slate-300">
-            Ukuran kasar ruangan atau kabinet.
+            Perkiraan panjang dan lebar ruang atau ukuran kabinet yang Anda butuhkan.
           </p>
         </div>
 
         <div class="rounded-2xl bg-white/10 p-4">
-          <p class="text-sm font-semibold text-white">3. Kirim Referensi</p>
+          <p class="text-sm font-semibold text-white">Referensi desain</p>
           <p class="mt-2 text-sm leading-6 text-slate-300">
-            Contoh kabinet, finishing, atau style yang disukai.
+            Contoh kabinet, finishing, atau gaya yang Anda suka.
           </p>
         </div>
       </div>

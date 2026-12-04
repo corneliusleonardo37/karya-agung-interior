@@ -1,32 +1,32 @@
 export const services = [
   {
-    title: 'Kitchen Set Custom',
+    title: 'Kitchen set custom',
     description:
-      'Pembuatan kitchen set untuk dapur rumah, apartemen, dan pantry dengan ukuran, layout penyimpanan, material, finishing, dan aksesoris yang disesuaikan.',
+      'Kami membuat kitchen set untuk dapur rumah, apartemen, dan pantry. Ukuran dan susunan kabinet mengikuti ruang serta kebutuhan penyimpanan Anda.',
   },
   {
-    title: 'Kabinet Custom',
+    title: 'Kabinet custom',
     description:
-      'Kabinet penyimpanan, kabinet bawah tangga, kabinet display, meja kerja built-in, dan storage custom agar ruang lebih rapi dan mudah digunakan.',
+      'Kami membuat kabinet penyimpanan, kabinet bawah tangga, kabinet display, dan meja kerja tanam.',
   },
   {
-    title: 'Wardrobe & Lemari Custom',
+    title: 'Lemari pakaian custom',
     description:
-      'Lemari pakaian dan wardrobe custom yang mengikuti ukuran kamar, kebutuhan gantungan, laci, rak, dan penyimpanan harian.',
+      'Lemari mengikuti ukuran kamar dan barang yang Anda simpan. Anda bisa memilih pembagian gantungan, laci, dan rak.',
   },
   {
-    title: 'Wall Panel & Backdrop TV',
+    title: 'Wall panel dan backdrop TV',
     description:
-      'Pembuatan wall panel dan backdrop TV untuk ruang keluarga, kamar, area tamu, atau area usaha dengan hasil rapi dan proporsional.',
+      'Panel dinding dan backdrop TV sesuai ukuran dinding ruang keluarga, kamar, area tamu, atau tempat usaha.',
   },
   {
-    title: 'Built-in Furniture',
+    title: 'Furnitur tanam',
     description:
-      'Furniture tanam seperti kabinet TV, rak display, meja kerja, credenza, dan storage built-in yang dibuat sesuai kondisi ruang.',
+      'Kabinet TV, rak display, meja kerja, dan kredensa yang dibuat mengikuti ukuran ruang.',
   },
   {
-    title: 'Cabinetry untuk Usaha',
+    title: 'Kabinet untuk usaha',
     description:
-      'Kabinet display, meja kasir, rak penyimpanan, dan furniture custom ringan untuk toko, klinik, kantor kecil, atau usaha rumahan.',
+      'Kabinet display, meja kasir, rak penyimpanan, dan perabot custom ringan untuk toko, klinik, kantor kecil, atau usaha rumahan.',
   },
 ];

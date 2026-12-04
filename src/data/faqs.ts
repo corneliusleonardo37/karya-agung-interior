@@ -2,42 +2,42 @@ export const faqs = [
   {
     question: 'Berapa harga kitchen set custom?',
     answer:
-      'Kitchen set custom mulai dari Rp2.300.000 per meter lari. Harga final menyesuaikan ukuran, layout, material, top table, aksesoris, dan kondisi lokasi.',
+      'Harganya mulai dari Rp2.300.000 per meter lari. Harga akhir bergantung pada ukuran, tata letak, bahan, top table, aksesori, dan kondisi lokasi.',
   },
   {
     question: 'Apakah konsultasi via WhatsApp gratis?',
     answer:
-      'Ya, konsultasi awal via WhatsApp gratis. Anda bisa mengirim foto area, ukuran kasar, lokasi, referensi desain, dan kebutuhan kabinet.',
+      'Konsultasi awal gratis. Kirim foto area, perkiraan ukuran, lokasi proyek, dan referensi desain. Ceritakan juga kebutuhan kabinet Anda.',
   },
   {
     question: 'Apakah desain 3D gratis?',
     answer:
-      'Ya, desain 3D kabinet gratis untuk membantu klien memahami bentuk dan layout kabinet. Render bisa dibuat by request, tetapi membutuhkan waktu lebih lama.',
+      'Desain 3D kabinet gratis. Dari desain ini, Anda bisa melihat bentuk dan tata letak kabinet. Render tersedia atas permintaan dengan waktu pengerjaan lebih lama.',
   },
   {
     question: 'Apakah pengukuran berbayar?',
     answer:
-      'Ya, biaya pengukuran Rp500.000 dan akan mengurangi total tagihan jika lanjut produksi.',
+      'Biaya pengukuran Rp500.000. Kami memotongnya dari total tagihan jika Anda lanjut ke produksi.',
   },
   {
     question: 'Kapan penawaran resmi diberikan?',
     answer:
-      'Penawaran resmi diberikan setelah pengukuran, karena harga kabinet sangat bergantung pada ukuran, layout, material, aksesoris, dan kondisi lokasi.',
+      'Kami memberikan penawaran resmi setelah mengukur lokasi. Harga mengikuti ukuran ruang, tata letak kabinet, bahan, aksesori, dan kondisi di lokasi.',
   },
   {
     question: 'Bagaimana sistem pembayarannya?',
     answer:
-      'Pembayaran dilakukan bertahap: 50% untuk mulai produksi, 45% sebelum pengiriman dan pemasangan, dan 5% setelah serah terima.',
+      'Anda membayar 50% untuk memulai produksi, 45% sebelum pengiriman dan pemasangan, dan 5% setelah serah terima.',
   },
   {
     question: 'Apakah bisa membuat kabinet saja tanpa desain interior penuh?',
     answer:
-      'Bisa. Karya Agung Interior fokus pada pembuatan kitchen set, wardrobe, kabinet custom, wall panel, backdrop TV, dan built-in furniture. Kami tidak memposisikan diri sebagai jasa desain interior full-service.',
+      'Bisa. Anda dapat memesan kitchen set, lemari pakaian, kabinet custom, wall panel, backdrop TV, atau furnitur tanam sebagai pekerjaan tersendiri. Kami menyediakan desain untuk kabinet yang Anda pesan.',
   },
   {
     question: 'Apakah menerima pekerjaan plafon, pagar, atau renovasi umum?',
     answer:
-      'Untuk saat ini fokus utama kami adalah cabinetry custom seperti kitchen set, kabinet, wardrobe, wall panel, backdrop TV, dan built-in furniture.',
+      'Saat ini layanan kami mencakup pembuatan kitchen set, kabinet, lemari pakaian, wall panel, backdrop TV, dan furnitur tanam.',
   },
   {
     question: 'Area pengerjaan di mana saja?',

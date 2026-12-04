@@ -4,7 +4,7 @@ export const portfolioItems = [
     category: 'Kitchen Set Custom',
     location: 'BSD',
     description:
-      'Kitchen set custom untuk dapur terbatas dengan layout penyimpanan yang rapi, ukuran presisi, dan tampilan yang nyaman dipakai harian.',
+      'Kitchen set untuk dapur kecil, dengan kabinet yang mengikuti ukuran ruang dan kebutuhan penyimpanan sehari-hari.',
     image: { slug: 'kitchen-set-compact', height: 960 },
   },
   {
@@ -12,7 +12,7 @@ export const portfolioItems = [
     category: 'Kabinet Custom',
     location: 'Tangerang',
     description:
-      'Kabinet storage custom untuk merapikan barang harian, menyesuaikan ukuran ruang, dan membuat area rumah lebih tertata.',
+      'Kabinet untuk menyimpan barang sehari-hari, dibuat mengikuti ukuran ruang.',
     image: { slug: 'kabinet-storage-rumah', height: 960 },
   },
   {
@@ -20,7 +20,7 @@ export const portfolioItems = [
     category: 'Wall Panel & Backdrop TV',
     location: 'Serpong',
     description:
-      'Backdrop TV dan wall panel sederhana untuk membuat area TV terlihat lebih rapi, proporsional, dan mudah dipadukan dengan kabinet penyimpanan.',
+      'Backdrop TV dan panel dinding yang bisa dipadukan dengan kabinet penyimpanan.',
     image: { slug: 'backdrop-tv-minimalis', height: 1559 },
   },
   {
@@ -28,7 +28,7 @@ export const portfolioItems = [
     category: 'Wardrobe Custom',
     location: 'Tangerang Selatan',
     description:
-      'Lemari custom yang dirancang mengikuti kebutuhan penyimpanan pakaian, barang pribadi, dan ukuran kamar.',
+      'Lemari untuk pakaian dan barang pribadi, dibuat mengikuti ukuran kamar.',
     image: { slug: 'lemari-custom-kamar', height: 960 },
   },
   {
@@ -36,7 +36,7 @@ export const portfolioItems = [
     category: 'Kabinet Apartemen',
     location: 'Jabodetabek',
     description:
-      'Kabinet dan storage custom untuk apartemen agar ruang kecil tetap rapi, fungsional, dan tidak terasa penuh.',
+      'Kabinet penyimpanan yang dibuat sesuai ukuran ruang apartemen.',
     image: { slug: 'kabinet-compact-apartemen', height: 960 },
   },
   {

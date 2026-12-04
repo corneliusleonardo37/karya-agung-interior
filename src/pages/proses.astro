@@ -8,49 +8,44 @@ import { processSteps } from '../data/process';
 
 const paymentSteps = [
   {
-    title: 'Biaya Pengukuran',
+    title: 'Biaya pengukuran',
     description:
-      'Biaya pengukuran Rp500.000 dan akan mengurangi total tagihan jika klien lanjut produksi.',
+      'Biayanya Rp500.000. Kami memotongnya dari total tagihan jika Anda lanjut ke produksi.',
   },
   {
-    title: 'Termin 1 - 50%',
+    title: 'Termin pertama (50%)',
     description:
-      'Dibayarkan untuk memulai produksi setelah desain 3D kabinet, spesifikasi, dan penawaran disetujui.',
+      'Bayar untuk memulai produksi setelah Anda menyetujui desain 3D, spesifikasi, dan penawaran.',
   },
   {
-    title: 'Termin 2 - 45%',
+    title: 'Termin kedua (45%)',
     description:
-      'Dibayarkan sebelum pengiriman dan pemasangan kabinet ke lokasi.',
+      'Bayar sebelum kami mengirim dan memasang kabinet.',
   },
   {
-    title: 'Pelunasan - 5%',
+    title: 'Pelunasan (5%)',
     description:
-      'Dibayarkan setelah pekerjaan selesai dicek bersama dan serah terima dilakukan.',
+      'Lunasi setelah kita memeriksa hasil pemasangan dan menyelesaikan serah terima.',
   },
 ];
 ---
 
 <Layout
-  title="Proses Kerja Karya Agung Interior - Kitchen Set dan Kabinet Custom"
-  description="Lihat proses pembuatan kitchen set dan kabinet custom, mulai dari konsultasi, pengukuran dan desain 3D hingga pemasangan."
+  title="Proses Pembuatan Kitchen Set | Karya Agung Interior"
+  description="Lihat proses pembuatan kitchen set dan kabinet custom dari konsultasi hingga pemasangan, termasuk jadwal pembayaran."
   canonicalPath="/proses"
 >
   <main class="min-h-screen bg-stone-50 text-stone-900">
     <Header />
 
     <section class="mx-auto max-w-6xl px-6 pb-20 pt-32">
-      <p class="text-sm font-semibold uppercase tracking-[0.3em] text-slate-900">
-        Proses Kerja
-      </p>
-
-      <h1 class="mt-4 max-w-4xl text-4xl font-bold leading-tight tracking-tight md:text-6xl">
-        Proses pembuatan kabinet yang jelas dari konsultasi sampai pemasangan.
+      <h1 class="max-w-4xl text-4xl font-bold leading-tight tracking-tight md:text-6xl">
+        Proses pembuatan kitchen set dan kabinet
       </h1>
 
       <p class="mt-6 max-w-2xl text-lg leading-8 text-stone-600">
-        Kami membantu klien memahami setiap tahap pengerjaan kitchen set,
-        wardrobe, kabinet custom, wall panel, dan built-in furniture agar
-        keputusan lebih jelas sebelum produksi dimulai.
+        Sebelum produksi, Anda bisa meninjau desain 3D, spesifikasi, dan penawaran
+        harga. Tim kami menangani pengerjaan sampai kabinet terpasang.
       </p>
     </section>
 
@@ -70,19 +65,15 @@ const paymentSteps = [
 
     <section class="bg-stone-50 px-6 py-20">
       <div class="mx-auto max-w-6xl">
-        <p class="text-sm font-semibold uppercase tracking-[0.3em] text-slate-900">
-          Harga & Pembayaran
-        </p>
-
-        <h2 class="mt-4 max-w-3xl text-3xl font-bold tracking-tight md:text-4xl">
-          Pembayaran bertahap agar proses produksi tetap jelas.
+        <h2 class="max-w-3xl text-3xl font-bold tracking-tight md:text-4xl">
+          Biaya pengukuran dan jadwal pembayaran
         </h2>
 
         <p class="mt-5 max-w-3xl leading-8 text-stone-600">
-          Konsultasi awal via WhatsApp dan desain 3D kabinet gratis. Penawaran
-          resmi baru diberikan setelah pengukuran, karena harga final mengikuti
-          ukuran, layout, material, aksesoris, top table, tingkat kesulitan, dan
-          kondisi lokasi.
+          Konsultasi awal via WhatsApp dan desain 3D kabinet gratis. Kami menghitung
+          penawaran setelah mengukur lokasi dan membahas tata letak, bahan, aksesori,
+          serta top table. Kondisi ruang dan tingkat kesulitan pemasangan juga
+          memengaruhi harga.
         </p>
 
         <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
