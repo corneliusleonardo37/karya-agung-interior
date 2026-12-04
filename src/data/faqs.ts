@@ -1,3 +1,5 @@
+import { site } from './site';
+
 export const faqs = [
   {
     question: 'Berapa harga kitchen set custom?',
@@ -42,6 +44,6 @@ export const faqs = [
   {
     question: 'Area pengerjaan di mana saja?',
     answer:
-      'Kami melayani Tangerang Selatan, BSD, Serpong, Jakarta, Surabaya, Sidoarjo, dan area sekitar sesuai kebutuhan pekerjaan.',
+      `Workshop kami ada di ${site.workshops}. Kami melayani seluruh ${site.serviceArea}.`,
   },
 ];

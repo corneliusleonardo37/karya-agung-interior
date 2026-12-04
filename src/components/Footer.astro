@@ -22,14 +22,11 @@ import { site, whatsappUrl } from '../data/site';
 
     </div>
 
-    <!-- Area Layanan -->
+    <!-- Workshop dan area layanan -->
     <div>
-      <h3 class="font-semibold text-white">Area layanan</h3>
-      <ul class="mt-4 space-y-2 text-sm text-slate-400">
-        {site.areas.map((area) => (
-          <li>{area}</li>
-        ))}
-      </ul>
+      <h3 class="font-semibold text-white">Workshop</h3>
+      <p class="mt-4 text-sm text-slate-400">{site.workshops}</p>
+      <p class="mt-2 text-sm text-slate-400">Melayani seluruh {site.serviceArea}</p>
       <p class="mt-5 text-xs font-medium text-slate-400">
         {site.legalName}
       </p>

@@ -18,7 +18,8 @@ export const site = {
     postalCode: '61234',
     addressCountry: 'ID',
   },
-  areas: ['Tangerang Selatan, BSD, Serpong, Jakarta, Surabaya, Sidoarjo'],
+  workshops: 'Sidoarjo dan BSD',
+  serviceArea: 'Indonesia',
 };
 
 export const localBusinessId = `${site.url}/#business`;

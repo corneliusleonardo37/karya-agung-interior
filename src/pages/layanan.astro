@@ -6,11 +6,12 @@ import WhatsAppButton from '../components/WhatsAppButton.astro';
 import CTASection from '../components/CTASection.astro';
 import PricingSection from '../components/PricingSection.astro';
 import { services } from '../data/services';
+import { site } from '../data/site';
 ---
 
 <Layout
   title="Jasa Kitchen Set Custom BSD | Karya Agung Interior"
-  description="Jasa kitchen set custom, kabinet, lemari pakaian, dan wall panel untuk rumah dan usaha di BSD dan Tangerang Selatan."
+  description={`Jasa kitchen set custom, lemari pakaian, dan wall panel. Workshop di ${site.workshops}, melayani seluruh ${site.serviceArea}.`}
   canonicalPath="/layanan"
 >
   <main class="min-h-screen bg-stone-50 text-stone-900">

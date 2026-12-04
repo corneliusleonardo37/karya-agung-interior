@@ -8,7 +8,7 @@ import { site, whatsappUrl } from '../data/site';
 const consultationItems = [
   'Foto area yang ingin dibuat kitchen set, kabinet, wardrobe, atau wall panel.',
   'Perkiraan ukuran area atau ruangan.',
-  'Lokasi proyek, misalnya BSD, Serpong, Tangerang Selatan, Jakarta, Surabaya, atau Sidoarjo.',
+  'Kota atau kabupaten tempat proyek Anda.',
   'Jenis kabinet yang dibutuhkan.',
   'Referensi desain dari Pinterest, Instagram, katalog, render, atau foto kabinet.',
   'Kisaran anggaran dan tambahan yang dibutuhkan, seperti top table, laci, atau LED.',
@@ -17,7 +17,7 @@ const consultationItems = [
 
 <Layout
   title="Kontak dan Konsultasi | Karya Agung Interior"
-  description="Konsultasi gratis untuk kitchen set dan kabinet custom via WhatsApp. Lihat alamat kami di Sidoarjo dan area layanan."
+  description={`Konsultasi gratis via WhatsApp. Workshop di ${site.workshops}, melayani proyek di seluruh ${site.serviceArea}.`}
   canonicalPath="/kontak"
 >
   <main class="min-h-screen bg-slate-50 text-slate-950">
@@ -56,7 +56,7 @@ const consultationItems = [
             </p>
 
             <div>
-              <p class="font-semibold text-slate-950">Alamat</p>
+              <p class="font-semibold text-slate-950">Alamat di Sidoarjo</p>
               <address class="mt-1 not-italic">
                 {site.address.streetAddress}, {site.address.addressLocality},
                 {site.address.addressRegion} {site.address.postalCode}
@@ -78,19 +78,13 @@ const consultationItems = [
         </div>
 
         <div class="rounded-3xl border border-slate-200 bg-slate-50 p-8">
-          <h2 class="text-2xl font-bold text-slate-950">Area layanan</h2>
-
-          <ul class="mt-6 grid gap-3 text-slate-600 sm:grid-cols-2">
-            {site.areas.map((area) => (
-              <li class="rounded-2xl bg-white px-4 py-3">
-                {area}
-              </li>
-            ))}
-          </ul>
+          <h2 class="text-2xl font-bold text-slate-950">Workshop</h2>
 
           <p class="mt-6 leading-8 text-slate-600">
-            Jika proyek Anda ada di sekitar area ini, sebutkan lokasinya saat
-            konsultasi.
+            {site.workshops}
+          </p>
+          <p class="mt-2 leading-8 text-slate-600">
+            Melayani seluruh {site.serviceArea}.
           </p>
         </div>
       </div>

@@ -119,7 +119,7 @@ const serviceSchema = {
   '@type': 'Service',
   name: 'Estimasi Harga Kitchen Set dan Kabinet Custom',
   provider: { '@id': localBusinessId },
-  areaServed: site.areas,
+  areaServed: site.serviceArea,
   serviceType: [
     'Kitchen Set Custom',
     'Custom Cabinet',
@@ -286,11 +286,10 @@ const faqSchema = {
     <section class="bg-white px-6 py-20">
       <div class="mx-auto max-w-6xl">
         <h2 class="max-w-3xl text-3xl font-bold tracking-tight text-slate-950 md:text-4xl">
-          Area layanan
+          Workshop
         </h2>
         <p class="mt-5 max-w-3xl leading-8 text-slate-600">
-          Kami melayani proyek di BSD, Tangerang Selatan, Serpong, Jakarta,
-          Surabaya, Sidoarjo, dan sekitarnya.
+          {site.workshops}. Melayani seluruh {site.serviceArea}.
         </p>
       </div>
     </section>
