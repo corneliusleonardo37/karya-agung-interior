@@ -4,9 +4,10 @@ interface Props {
   alt: string;
   sizes: string;
   class: string;
+  loading?: 'eager' | 'lazy';
 }
 
-const { image, alt, sizes, class: imageClass } = Astro.props;
+const { image, alt, sizes, class: imageClass, loading = 'lazy' } = Astro.props;
 const imagePath = `/portfolio/${image.slug}`;
 const fullSizeImage = `${imagePath}-720.webp`;
 ---
@@ -17,7 +18,7 @@ const fullSizeImage = `${imagePath}-720.webp`;
   sizes={sizes}
   width="720"
   height={image.height}
-  loading="lazy"
+  loading={loading}
   decoding="async"
   alt={alt}
   class={imageClass}

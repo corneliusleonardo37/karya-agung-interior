@@ -35,13 +35,14 @@ import { portfolioItems } from '../data/portfolio';
     <section class="bg-white px-6 py-20">
       <div class="mx-auto max-w-6xl">
         <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {portfolioItems.map((item) => (
+          {portfolioItems.map((item, index) => (
             <article class="overflow-hidden rounded-3xl border border-stone-200 bg-stone-50 transition hover:-translate-y-1 hover:shadow-sm">
               {item.image ? (
                 <PortfolioImage
                   image={item.image}
                   alt={`${item.title} - ${item.category} di ${item.location}`}
                   sizes="(min-width: 75rem) 23rem, (min-width: 64rem) calc((100vw - 6rem) / 3), (min-width: 48rem) calc((100vw - 4.5rem) / 2), calc(100vw - 3rem)"
+                  loading={index === 0 ? 'eager' : 'lazy'}
                   class="h-64 w-full object-cover"
                 />
               ) : (
