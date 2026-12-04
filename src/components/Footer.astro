@@ -1,5 +1,5 @@
 ---
-import { site } from '../data/site';
+import { site, whatsappUrl } from '../data/site';
 ---
 
 <footer class="bg-black px-6 py-12 text-slate-300">
@@ -31,7 +31,7 @@ import { site } from '../data/site';
           <li>{area}</li>
         ))}
       </ul>
-      <p class="mt-5 text-xs font-medium text-slate-500">
+      <p class="mt-5 text-xs font-medium text-slate-400">
         {site.legalName}
       </p>
     </div>
@@ -42,7 +42,7 @@ import { site } from '../data/site';
       <ul class="mt-4 space-y-2 text-sm text-slate-400">
         <li>
           <a
-            href={site.whatsappUrl}
+            href={whatsappUrl}
             class="transition hover:text-white"
             target="_blank"
             rel="noopener noreferrer"
@@ -71,7 +71,7 @@ import { site } from '../data/site';
     </div>
   </div>
 
-  <div class="mx-auto mt-10 max-w-6xl border-t border-slate-900 pt-6 text-center text-sm text-slate-500 md:text-left">
+  <div class="mx-auto mt-10 max-w-6xl border-t border-slate-900 pt-6 text-center text-sm text-slate-400 md:text-left">
     Copyright 2026 {site.name}. All rights reserved.
   </div>
 </footer>

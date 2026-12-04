@@ -3,11 +3,11 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import WhatsAppButton from '../components/WhatsAppButton.astro';
-import { site } from '../data/site';
+import { buildWhatsAppUrl, localBusinessId, site } from '../data/site';
 
-const estimateWhatsappUrl = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
+const estimateWhatsappUrl = buildWhatsAppUrl(
   'Halo Karya Agung Interior, saya ingin cek estimasi harga kitchen set/kabinet custom. Saya ingin kirim foto area, ukuran kasar, lokasi proyek, dan referensi desain.'
-)}`;
+);
 
 const priceRows = [
   {
@@ -118,14 +118,7 @@ const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'Estimasi Harga Kitchen Set dan Kabinet Custom',
-  provider: {
-    '@type': 'LocalBusiness',
-    name: site.name,
-    legalName: site.legalName,
-    url: site.url,
-    telephone: `+${site.whatsappNumber}`,
-    areaServed: site.areas,
-  },
+  provider: { '@id': localBusinessId },
   areaServed: site.areas,
   serviceType: [
     'Kitchen Set Custom',
@@ -154,7 +147,7 @@ const faqSchema = {
 
 <Layout
   title="Estimasi Harga Kitchen Set BSD | Karya Agung Interior"
-  description="Estimasi harga kitchen set custom dan kabinet untuk BSD, Tangerang Selatan, Serpong, Jakarta, Surabaya, dan Sidoarjo. Cek budget awal Anda sebelum survey."
+  description="Cek harga awal kitchen set dan kabinet custom, biaya pengukuran, serta pilihan tambahan seperti top table dan LED."
   keywords="estimasi harga kitchen set, harga kitchen set custom, harga kabinet custom, kitchen set BSD, kitchen set Tangerang Selatan, kabinet custom BSD, kabinet custom Tangerang Selatan, wardrobe custom, built-in furniture, wall panel, backdrop TV"
   canonicalPath="/estimasi-harga"
 >
@@ -194,7 +187,7 @@ const faqSchema = {
         </a>
       </div>
 
-      <p class="mt-4 max-w-2xl text-sm leading-6 text-stone-500">
+      <p class="mt-4 max-w-2xl text-sm leading-6 text-stone-700">
         Kirim foto area, ukuran kasar, lokasi proyek, dan referensi desain agar
         estimasi awal lebih mudah dihitung.
       </p>
@@ -234,7 +227,7 @@ const faqSchema = {
             ))}
           </ul>
 
-          <p class="mt-6 text-sm leading-7 text-slate-500">
+          <p class="mt-6 text-sm leading-7 text-slate-700">
             Render bisa dibuat by request, tetapi membutuhkan waktu pengerjaan
             lebih lama.
           </p>
@@ -291,7 +284,7 @@ const faqSchema = {
             sekitar 3 x Rp2,3 juta = Rp6,9 juta, belum termasuk top table, LED,
             atau tambahan aksesoris jika dibutuhkan.
           </p>
-          <p class="mt-5 text-sm leading-7 text-slate-500">
+          <p class="mt-5 text-sm leading-7 text-slate-700">
             Contoh ini hanya simulasi kasar. Harga final mengikuti hasil
             pengukuran dan spesifikasi.
           </p>

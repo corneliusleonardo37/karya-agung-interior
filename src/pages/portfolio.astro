@@ -4,12 +4,13 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import WhatsAppButton from '../components/WhatsAppButton.astro';
 import CTASection from '../components/CTASection.astro';
+import PortfolioImage from '../components/PortfolioImage.astro';
 import { portfolioItems } from '../data/portfolio';
 ---
 
 <Layout
   title="Portfolio Kitchen Set Custom BSD | Karya Agung Interior"
-  description="Lihat portfolio kitchen set custom, kabinet, wardrobe, wall panel, dan built-in furniture Karya Agung Interior di BSD, Tangerang, Serpong, dan sekitarnya."
+  description="Lihat hasil proyek kitchen set, kabinet, wardrobe, dan backdrop TV custom di BSD, Tangerang, serta Serpong."
   canonicalPath="/portfolio"
 >
   <main class="min-h-screen bg-stone-50 text-stone-900">
@@ -37,9 +38,10 @@ import { portfolioItems } from '../data/portfolio';
           {portfolioItems.map((item) => (
             <article class="overflow-hidden rounded-3xl border border-stone-200 bg-stone-50 transition hover:-translate-y-1 hover:shadow-sm">
               {item.image ? (
-                <img
-                  src={item.image}
+                <PortfolioImage
+                  image={item.image}
                   alt={`${item.title} - ${item.category} di ${item.location}`}
+                  sizes="(min-width: 75rem) 23rem, (min-width: 64rem) calc((100vw - 6rem) / 3), (min-width: 48rem) calc((100vw - 4.5rem) / 2), calc(100vw - 3rem)"
                   class="h-64 w-full object-cover"
                 />
               ) : (

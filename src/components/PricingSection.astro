@@ -1,9 +1,9 @@
 ---
-import { site } from '../data/site';
+import { buildWhatsAppUrl } from '../data/site';
 
-const whatsappUrl = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
+const whatsappUrl = buildWhatsAppUrl(
   'Halo Karya Agung Interior, saya ingin cek estimasi kitchen set/kabinet custom. Berikut foto area, ukuran kasar, lokasi proyek, dan referensi yang saya suka.'
-)}`;
+);
 
 const { variant = 'standard' } = Astro.props;
 const isHomepage = variant === 'homepage';

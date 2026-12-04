@@ -6,16 +6,27 @@ export const site = {
 
   whatsappNumber: '6281331874471',
   whatsappDisplay: '0813-3187-4471',
-  whatsappUrl:
-  'https://wa.me/6281331874471?text=Halo%20Karya%20Agung%20Interior,%20saya%20ingin%20konsultasi%20untuk%20pembuatan%20kitchen%20set%2Fkabinet%20custom.',
-  
+
   instagram: '@karyaagung_interior',
   instagramUrl: 'https://www.instagram.com/karyaagung_interior',
   email: 'hello@karyaagunginterior.com',
 
-  areas: [ 'Tangerang Selatan, BSD, Serpong, Jakarta, Surabaya, Sidoarjo', ],
+  address: {
+    streetAddress: 'Jl. Raya Kemiri No. 31, Kemiri, Kec. Sidoarjo',
+    addressLocality: 'Kabupaten Sidoarjo',
+    addressRegion: 'Jawa Timur',
+    postalCode: '61234',
+    addressCountry: 'ID',
+  },
+  areas: ['Tangerang Selatan, BSD, Serpong, Jakarta, Surabaya, Sidoarjo'],
 };
 
-export const whatsappUrl = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
-  site.whatsappMessage
-)}`;
+export const localBusinessId = `${site.url}/#business`;
+
+export function buildWhatsAppUrl(message: string) {
+  return `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(message)}`;
+}
+
+export const whatsappUrl = buildWhatsAppUrl(
+  'Halo Karya Agung Interior, saya ingin konsultasi untuk pembuatan kitchen set/kabinet custom.'
+);

@@ -1,4 +1,5 @@
 ---
+import PortfolioImage from './PortfolioImage.astro';
 import { portfolioItems } from '../data/portfolio';
 ---
 
@@ -22,9 +23,10 @@ import { portfolioItems } from '../data/portfolio';
       {portfolioItems.slice(0, 3).map((item) => (
         <div class="overflow-hidden rounded-3xl border border-slate-200 bg-white transition hover:-translate-y-1 hover:shadow-sm">
           {item.image ? (
-            <img
-              src={item.image}
+            <PortfolioImage
+              image={item.image}
               alt={`${item.title} - ${item.category} di ${item.location}`}
+              sizes="(min-width: 75rem) 23rem, (min-width: 48rem) calc((100vw - 6rem) / 3), calc(100vw - 3rem)"
               class="h-48 w-full object-cover"
             />
           ) : (

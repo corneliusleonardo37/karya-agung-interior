@@ -16,8 +16,8 @@ const consultationItems = [
 ---
 
 <Layout
-  title="Kontak Karya Agung Interior - Konsultasi Kitchen Set dan Kabinet Custom"
-  description="Hubungi Karya Agung Interior untuk konsultasi kitchen set custom, kabinet custom, wardrobe, wall panel, backdrop TV, dan built-in furniture."
+  title="Kontak dan Konsultasi | Karya Agung Interior"
+  description="Konsultasi kitchen set dan kabinet custom via WhatsApp. Lihat alamat Karya Agung Interior di Sidoarjo dan area layanan kami."
   canonicalPath="/kontak"
 >
   <main class="min-h-screen bg-slate-50 text-slate-950">
@@ -59,6 +59,14 @@ const consultationItems = [
               <span class="font-semibold text-slate-950">Email:</span>
               {site.email}
             </p>
+
+            <div>
+              <p class="font-semibold text-slate-950">Alamat</p>
+              <address class="mt-1 not-italic">
+                {site.address.streetAddress}, {site.address.addressLocality},
+                {site.address.addressRegion} {site.address.postalCode}
+              </address>
+            </div>
           </div>
 
           <p class="mt-6 leading-8 text-slate-600">

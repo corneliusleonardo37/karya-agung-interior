@@ -8,5 +8,5 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
   },
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !['/links', '/links/'].includes(new URL(page).pathname) })],
 });

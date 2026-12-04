@@ -5,7 +5,7 @@ export const portfolioItems = [
     location: 'BSD',
     description:
       'Kitchen set custom untuk dapur terbatas dengan layout penyimpanan yang rapi, ukuran presisi, dan tampilan yang nyaman dipakai harian.',
-    image: '/portfolio/3.jpeg',
+    image: { slug: 'kitchen-set-compact', height: 960 },
   },
   {
     title: 'Kabinet Storage Rumah',
@@ -13,7 +13,7 @@ export const portfolioItems = [
     location: 'Tangerang',
     description:
       'Kabinet storage custom untuk merapikan barang harian, menyesuaikan ukuran ruang, dan membuat area rumah lebih tertata.',
-    image: '/portfolio/1.jpeg',
+    image: { slug: 'kabinet-storage-rumah', height: 960 },
   },
   {
     title: 'Backdrop TV Minimalis',
@@ -21,7 +21,7 @@ export const portfolioItems = [
     location: 'Serpong',
     description:
       'Backdrop TV dan wall panel sederhana untuk membuat area TV terlihat lebih rapi, proporsional, dan mudah dipadukan dengan kabinet penyimpanan.',
-    image: '/portfolio/7.jpeg',
+    image: { slug: 'backdrop-tv-minimalis', height: 1559 },
   },
   {
     title: 'Lemari Custom Kamar',
@@ -29,7 +29,7 @@ export const portfolioItems = [
     location: 'Tangerang Selatan',
     description:
       'Lemari custom yang dirancang mengikuti kebutuhan penyimpanan pakaian, barang pribadi, dan ukuran kamar.',
-    image: '/portfolio/4.jpeg',
+    image: { slug: 'lemari-custom-kamar', height: 960 },
   },
   {
     title: 'Kabinet Compact Apartemen',
@@ -37,7 +37,7 @@ export const portfolioItems = [
     location: 'Jabodetabek',
     description:
       'Kabinet dan storage custom untuk apartemen agar ruang kecil tetap rapi, fungsional, dan tidak terasa penuh.',
-    image: '/portfolio/6.jpeg',
+    image: { slug: 'kabinet-compact-apartemen', height: 960 },
   },
   {
     title: 'Kabinet Display Usaha',
@@ -45,6 +45,6 @@ export const portfolioItems = [
     location: 'Tangerang',
     description:
       'Kabinet display, meja kasir, rak penyimpanan, dan furniture custom ringan untuk toko, klinik, kantor kecil, atau usaha rumahan.',
-    image: '/portfolio/2.jpeg',
+    image: { slug: 'kabinet-display-usaha', height: 720 },
   },
 ];
