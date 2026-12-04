@@ -1,0 +1,86 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import WhatsAppButton from '../../components/WhatsAppButton.astro';
+import { localBusinessId, site } from '../../data/site';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('panduan');
+
+  return guides.map((guide) => ({
+    params: { slug: guide.id },
+    props: { guide },
+  }));
+}
+
+interface Props {
+  guide: CollectionEntry<'panduan'>;
+}
+
+const { guide } = Astro.props;
+const { title, description, publishedAt, image } = guide.data;
+const { Content } = await render(guide);
+const canonicalPath = `/panduan/${guide.id}/`;
+const canonicalUrl = new URL(canonicalPath, site.url).href;
+const publishedDate = publishedAt.toISOString().slice(0, 10);
+const dateLabel = new Intl.DateTimeFormat('id-ID', {
+  dateStyle: 'long',
+  timeZone: 'UTC',
+}).format(publishedAt);
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: title,
+  description,
+  mainEntityOfPage: canonicalUrl,
+  datePublished: publishedDate,
+  image: new URL(image.src, site.url).href,
+  author: { '@id': localBusinessId, '@type': 'Organization', name: site.name, url: site.url },
+};
+---
+
+<Layout
+  title={`${title} | ${site.name}`}
+  description={description}
+  canonicalPath={canonicalPath}
+  ogType="article"
+  image={image}
+>
+  <main class="min-h-screen bg-stone-50 text-stone-900">
+    <Header />
+
+    <article class="mx-auto max-w-3xl px-6 pb-20 pt-32">
+      <a href="/panduan/" class="text-sm font-semibold text-stone-700 underline underline-offset-4 hover:text-stone-950">
+        Semua panduan
+      </a>
+      <h1 class="mt-4 text-4xl font-bold leading-tight tracking-tight text-stone-950 md:text-5xl">
+        {title}
+      </h1>
+      <p class="mt-5 text-lg leading-8 text-stone-600">{description}</p>
+      <p class="mt-4 text-sm text-stone-600">
+        {site.name} · <time datetime={publishedDate}>{dateLabel}</time>
+      </p>
+
+      <img
+        src={image.src}
+        alt={image.alt}
+        width={image.width}
+        height={image.height}
+        fetchpriority="high"
+        decoding="async"
+        class="mt-8 aspect-[16/10] w-full rounded-3xl object-cover object-[50%_64%]"
+      />
+
+      <div class="mt-8 space-y-5 text-base leading-8 text-stone-700 [&_a]:font-medium [&_a]:text-stone-900 [&_a]:underline [&_a]:underline-offset-4 [&_h2]:mt-10 [&_h2]:text-2xl [&_h2]:font-semibold [&_h2]:tracking-tight [&_h2]:text-stone-950">
+        <Content />
+      </div>
+    </article>
+
+    <Footer />
+    <WhatsAppButton />
+    <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+  </main>
+</Layout>

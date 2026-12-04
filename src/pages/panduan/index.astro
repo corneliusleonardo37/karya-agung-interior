@@ -1,0 +1,60 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import WhatsAppButton from '../../components/WhatsAppButton.astro';
+
+const guides = (await getCollection('panduan')).sort(
+  (first, second) => second.data.publishedAt.getTime() - first.data.publishedAt.getTime()
+);
+---
+
+<Layout
+  title="Panduan Kitchen Set & Kabinet Custom | Karya Agung Interior"
+  description="Panduan memilih bahan, menyiapkan ukuran, dan merencanakan kitchen set atau kabinet custom."
+  canonicalPath="/panduan/"
+>
+  <main class="min-h-screen bg-stone-50 text-stone-900">
+    <Header />
+
+    <section class="mx-auto max-w-6xl px-6 pb-20 pt-32">
+      <h1 class="text-4xl font-bold leading-tight tracking-tight text-balance md:text-5xl lg:text-6xl">
+        Panduan Kitchen Set & Kabinet Custom
+      </h1>
+      <p class="mt-6 max-w-2xl text-lg leading-8 text-stone-600">
+        Pelajari cara memilih bahan dan menyiapkan kebutuhan ruang sebelum memesan kabinet.
+      </p>
+
+      <ul class="mt-10 max-w-4xl space-y-6">
+        {guides.map(({ id, data }) => (
+          <li>
+            <a
+              href={`/panduan/${id}/`}
+              aria-labelledby={`judul-${id}`}
+              class="grid overflow-hidden rounded-3xl border border-stone-200 bg-white transition hover:border-stone-400 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-800 md:grid-cols-2"
+            >
+              <img
+                src={data.image.src}
+                alt={data.image.alt}
+                width={data.image.width}
+                height={data.image.height}
+                decoding="async"
+                class="aspect-[16/10] w-full object-cover object-[50%_64%]"
+              />
+              <div class="self-center p-6 md:p-8">
+                <h2 id={`judul-${id}`} class="text-2xl font-semibold tracking-tight text-stone-950">
+                  {data.title}
+                </h2>
+                <p class="mt-4 leading-7 text-stone-600">{data.description}</p>
+              </div>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <Footer />
+    <WhatsAppButton />
+  </main>
+</Layout>

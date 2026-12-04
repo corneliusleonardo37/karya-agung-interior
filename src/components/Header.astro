@@ -1,36 +1,11 @@
 ---
 import { whatsappUrl } from '../data/site';
 
-const currentPath = Astro.url.pathname;
-const normalizedCurrentPath =
-  currentPath === '/' ? '/' : `/${currentPath.replace(/^\/+|\/+$/g, '')}`;
-
+const currentPath = Astro.url.pathname.replace(/\/?$/, '/');
 const navItems = [
-  {
-    label: 'Layanan',
-    href: '/layanan/',
-    isActive: normalizedCurrentPath === '/layanan',
-  },
-  {
-    label: 'Proses',
-    href: '/#proses',
-    isActive: false,
-  },
-  {
-    label: 'Portofolio',
-    href: '/portfolio/',
-    isActive: normalizedCurrentPath === '/portfolio',
-  },
-  {
-    label: 'FAQ',
-    href: '/#faq',
-    isActive: false,
-  },
-  {
-    label: 'Kontak',
-    href: '/kontak/',
-    isActive: normalizedCurrentPath === '/kontak',
-  },
+  { label: 'Layanan', href: '/layanan/' },
+  { label: 'Portofolio', href: '/portfolio/' },
+  { label: 'Panduan', href: '/panduan/' },
 ];
 ---
 
@@ -44,13 +19,14 @@ const navItems = [
       />
     </a>
 
-    <nav class="hidden items-center gap-8 text-sm font-medium text-slate-700 md:flex">
+    <nav aria-label="Navigasi utama" class="hidden items-center gap-8 text-sm font-medium text-slate-700 md:flex">
       {navItems.map((item) => (
         <a
           href={item.href}
+          aria-current={currentPath === item.href ? 'page' : undefined}
           class:list={[
             'transition hover:text-slate-950',
-            item.isActive ? 'font-bold text-slate-950' : 'text-slate-700',
+            currentPath.startsWith(item.href) ? 'font-bold text-slate-950' : 'text-slate-700',
           ]}
         >
           {item.label}
@@ -63,14 +39,14 @@ const navItems = [
       target="_blank"
       class="hidden rounded-full bg-slate-900 px-4 py-2 text-sm font-semibold text-white transition hover:bg-slate-950 md:inline-flex"
     >
-      Konsultasi WA
+      Konsultasi WhatsApp
     </a>
 
     <button
       id="mobile-menu-button"
       type="button"
       class="rounded-full border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-800 md:hidden"
-      aria-label="Buka menu navigasi"
+      aria-controls="mobile-menu"
       aria-expanded="false"
     >
       Menu
@@ -81,13 +57,14 @@ const navItems = [
     id="mobile-menu"
     class="hidden border-t border-slate-200 bg-white px-6 py-4 md:hidden"
   >
-    <nav class="mx-auto flex max-w-6xl flex-col gap-4 text-sm font-medium">
+    <nav aria-label="Navigasi utama" class="mx-auto flex max-w-6xl flex-col gap-4 text-sm font-medium">
       {navItems.map((item) => (
         <a
           href={item.href}
+          aria-current={currentPath === item.href ? 'page' : undefined}
           class:list={[
             'transition hover:text-slate-950',
-            item.isActive ? 'font-bold text-slate-950' : 'text-slate-700',
+            currentPath.startsWith(item.href) ? 'font-bold text-slate-950' : 'text-slate-700',
           ]}
         >
           {item.label}
@@ -99,7 +76,7 @@ const navItems = [
         target="_blank"
         class="mt-2 rounded-full bg-slate-900 px-4 py-3 text-center font-semibold text-white transition hover:bg-slate-950"
       >
-        Konsultasi via WhatsApp
+        Konsultasi WhatsApp
       </a>
     </nav>
   </div>
